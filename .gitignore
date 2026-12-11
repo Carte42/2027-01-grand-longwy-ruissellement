@@ -1,0 +1,11 @@
+node_modules
+dist
+pipeline/sources
+pipeline/travail
+*.docx
+*.xlsx
+*.pdf
+pipeline/03_bassins.py
+pipeline/explorer.py
+pipeline/planche_interne.py
+pipeline/__pycache__

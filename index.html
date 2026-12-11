@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rue de la Croisette, Chenières · Suivre l'eau de la parcelle à la rue</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div id="scene"></div>
+
+  <aside id="panneau">
+    <header>
+      <div class="sur-titre">Grand Longwy · Étude de ruissellement · Secteur 2</div>
+      <h1>Rue de la Croisette<span>Chenières</span></h1>
+      <p class="message">Suivre l'eau de la parcelle à la rue.</p>
+    </header>
+
+    <section id="chiffres"></section>
+
+    <section>
+      <h2>Couches</h2>
+      <label><input type="checkbox" data-couche="parcelles" checked /> Parcelles agricoles</label>
+      <label><input type="checkbox" data-couche="axes" checked /> Axes d'écoulement</label>
+      <label><input type="checkbox" data-couche="gouttes" checked /> Ruissellement animé</label>
+      <label><input type="checkbox" data-couche="bati" checked /> Bâti</label>
+      <label><input type="checkbox" data-couche="bassin" checked /> Bassin de la cuvette</label>
+      <div id="legende"></div>
+    </section>
+
+    <section id="info" hidden></section>
+
+    <footer>
+      Relief : IGN, LiDAR HD au pas de 2 m · Parcelles : RPG 2024 · Bâti et voirie : IGN, BD TOPO ·
+      Directions d'écoulement calculées par Carte 42.
+    </footer>
+  </aside>
+
+  <div id="territoire" hidden></div>
+
+  <div id="guide" hidden>
+    <div class="guide-etape"></div>
+    <h3 class="guide-titre"></h3>
+    <p class="guide-texte"></p>
+    <div class="guide-pied">
+      <div class="guide-points"></div>
+      <button class="passer" type="button">Passer</button>
+      <button class="precedent" type="button">Précédent</button>
+      <button class="suivant" type="button">Suivant</button>
+    </div>
+  </div>
+
+  <button id="aide" type="button" title="Relancer la visite guidée">?</button>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
